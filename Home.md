@@ -1,1 +1,3 @@
-Welcome to the awesome-adhd wiki!
+Welcome! This is a wiki for the [Awesome ADHD](https://github.com/XargsUK/awesome-adhd) project, an open-source, curated collection of resources, ideas, and apps for people with ADHD.
+
+If you've come across an excellent ADHD resource or have a life hack to share, feel free to [suggest](https://github.com/XargsUK/awesome-adhd/issues/new?assignees=XargsUK&labels=suggestion&projects=&template=%F0%9F%93%9A-new-resource-suggestion.md&title=%5BNEW+RESOURCE%5D)!
